@@ -1,0 +1,29 @@
+{
+  "name": "backlinkvet-mcp",
+  "version": "1.0.0",
+  "description": "Free MCP server to search and verify 1,780+ vetted SaaS, AI, MCP, and startup directories (DR, traffic, link type, cost, badge traps).",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "backlinkvet-mcp": "./index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "seo",
+    "backlinks",
+    "directories",
+    "saas",
+    "geo",
+    "ai-visibility"
+  ],
+  "homepage": "https://backlinkvet.com/directories/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/backlinkvet/backlinkvet-mcp.git"
+  },
+  "license": "MIT"
+}

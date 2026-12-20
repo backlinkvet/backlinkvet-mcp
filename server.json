@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.backlinkvet/mcp",
+  "description": "Free MCP server to search and check 1,780+ vetted SaaS, AI, MCP, and startup directories for DR, traffic, dofollow/nofollow links, and badge or paywall traps.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/backlinkvet/backlinkvet-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://backlinkvet.com/directories/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://backlinkvet.com/mcp"
+    }
+  ]
+}
